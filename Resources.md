@@ -3,7 +3,8 @@
 * AWS 
   * [Lambda versioning and aliases](https://forums.developer.amazon.com/articles/103964/create-version-and-alias-for-your-alexa-skill-lamb.html)
 
-* Skill Testing
+* Skill Testing and Automation
+  * [Amazon testing and automation blog](https://developer.amazon.com/blogs/alexa/post/e2f3d18c-13ca-4796-bc83-e8a196f20e57/building-engaging-alexa-skills-why-testing-and-automation-matter)
   * Bespoken Tools  
     * [Bespoken Docs](http://docs.bespoken.io/en/latest/)
     * [Getting Started With Unit Testing for Alexa](https://read.bespoken.io/unit-testing/getting-started/)
