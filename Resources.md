@@ -1,7 +1,8 @@
 * ASK
   * [ASK SDK for Node.js Documentation](https://ask-sdk-for-nodejs.readthedocs.io/en/latest/?badge=latest)
 * AWS 
-  * [Lambda versioning and aliases](https://forums.developer.amazon.com/articles/103964/create-version-and-alias-for-your-alexa-skill-lamb.html)
+  * [Lambda Versioning and Aliases, concepts and tricks - forum post](https://forums.developer.amazon.com/articles/103964/create-version-and-alias-for-your-alexa-skill-lamb.html)
+  * [Lambda Versioning and Aliases with Alexa Skill - YouTube Video](https://www.youtube.com/watch?v=04Ph7qsze3Y)
 
 * Skill Testing and Automation
   * [Amazon testing and automation blog](https://developer.amazon.com/blogs/alexa/post/e2f3d18c-13ca-4796-bc83-e8a196f20e57/building-engaging-alexa-skills-why-testing-and-automation-matter)
