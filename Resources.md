@@ -14,3 +14,8 @@
 * Alexa Skills Code Examples
   * https://github.com/martincostello/alexa-london-travel
 * [Alexa proof-of-concept Wiki](https://github.com/canada-ca/alexapoc-vdpalexa/wiki#alexa-proof-of-concept-wiki--wiki-de-l%C3%A9tude-de-faisabilit%C3%A9-dalexa)
+
+* GitHub Security Considerations
+  * [Deploying a Skill to GitHub and Hiding the Application Id](https://forums.developer.amazon.com/questions/31927/deploying-a-skill-to-github-and-hiding-the-applica.html?childToView=193123#comment-193123)
+
+
