@@ -17,6 +17,7 @@
   * https://github.com/ryandens/HelloWorld
   * https://github.com/tdmalone/travis-logs-to-papertrail
   * https://github.com/bespoken/GuessThePrice
+  * https://github.com/bespoken/skill-sample-nodejs-fact
 
 * [Alexa proof-of-concept Wiki](https://github.com/canada-ca/alexapoc-vdpalexa/wiki#alexa-proof-of-concept-wiki--wiki-de-l%C3%A9tude-de-faisabilit%C3%A9-dalexa)
 
