@@ -24,5 +24,6 @@
 
 * GitHub Security Considerations
   * [Deploying a Skill to GitHub and Hiding the Application Id](https://forums.developer.amazon.com/questions/31927/deploying-a-skill-to-github-and-hiding-the-applica.html?childToView=193123#comment-193123)
+  * [What in the .ask config is considered sensitive info?](https://forums.developer.amazon.com/questions/193137/what-in-the-ask-config-is-considered-sensitive-inf.html)
 
 
