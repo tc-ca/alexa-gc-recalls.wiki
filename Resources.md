@@ -8,6 +8,7 @@
 
 * Skill Testing and Automation
   * [Amazon testing and automation blog](https://developer.amazon.com/blogs/alexa/post/e2f3d18c-13ca-4796-bc83-e8a196f20e57/building-engaging-alexa-skills-why-testing-and-automation-matter)
+  * [Unit Testing: Creating Functional Alexa Skills](https://developer.amazon.com/blogs/alexa/post/35bdad3d-57c8-4623-88c6-815540697af5/unit-testing-create-functional-alexa-skills)
   * Bespoken Tools  
     * [Bespoken Docs](http://docs.bespoken.io/en/latest/)
     * [Getting Started With Unit Testing for Alexa](https://read.bespoken.io/unit-testing/getting-started/)
