@@ -27,4 +27,7 @@
   * [Deploying a Skill to GitHub and Hiding the Application Id](https://forums.developer.amazon.com/questions/31927/deploying-a-skill-to-github-and-hiding-the-applica.html?childToView=193123#comment-193123)
   * [What in the .ask config is considered sensitive info?](https://forums.developer.amazon.com/questions/193137/what-in-the-ask-config-is-considered-sensitive-inf.html)
 
+* Project Structure
+  * [Structure of a NodeJS API Project](https://medium.com/codebase/structure-of-a-nodejs-api-project-cdecb46ef3f8)
+
 
