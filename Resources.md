@@ -1,3 +1,5 @@
+* Courses
+   * [Alexa Amazon Designing for Conversation](https://developer.amazon.com/ask-resources/guided/conversational-design-workshop#/)
 * ASK
   * [ASK SDK for Node.js Documentation](https://ask-sdk-for-nodejs.readthedocs.io/en/latest/?badge=latest)
   * [How to Use Session Attributes in Your Alexa Skill to Enhance the Voice Experience](https://developer.amazon.com/blogs/alexa/post/08edaa00-59e2-46b7-aace-4080f2a87450/using-session-attributes-in-your-alexa-skill-to-enhance-the-voice-experience)
