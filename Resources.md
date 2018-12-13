@@ -4,6 +4,10 @@
   * [ASK SDK for Node.js Documentation](https://ask-sdk-for-nodejs.readthedocs.io/en/latest/?badge=latest)
   * [How to Use Session Attributes in Your Alexa Skill to Enhance the Voice Experience](https://developer.amazon.com/blogs/alexa/post/08edaa00-59e2-46b7-aace-4080f2a87450/using-session-attributes-in-your-alexa-skill-to-enhance-the-voice-experience)
   * [Alexa Skills Kit: How to call custom intent from another intent in ASK sdk V2](https://github.com/alexa/alexa-skills-kit-sdk-for-nodejs/issues/391)
+  * JSON Response
+     * [IntentRequest](https://developer.amazon.com/docs/custom-skills/request-types-reference.html#intentrequest)
+
+    
 * AWS 
   * [Lambda Versioning and Aliases, concepts and tricks - forum post](https://forums.developer.amazon.com/articles/103964/create-version-and-alias-for-your-alexa-skill-lamb.html)
   * [Lambda Versioning and Aliases with Alexa Skill - YouTube Video](https://www.youtube.com/watch?v=04Ph7qsze3Y)
