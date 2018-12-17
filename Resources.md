@@ -3,6 +3,7 @@
 * ASK
   * [ASK SDK for Node.js Documentation](https://ask-sdk-for-nodejs.readthedocs.io/en/latest/?badge=latest)
   * [How to Use Session Attributes in Your Alexa Skill to Enhance the Voice Experience](https://developer.amazon.com/blogs/alexa/post/08edaa00-59e2-46b7-aace-4080f2a87450/using-session-attributes-in-your-alexa-skill-to-enhance-the-voice-experience)
+  * [Request and response interceptors ](https://developer.amazon.com/blogs/alexa/post/0e2015e1-8be3-4513-94cb-da000c2c9db0/what-s-new-with-request-and-response-interceptors-in-the-alexa-skills-kit-sdk-for-node-js)
   * [Alexa Skills Kit: How to call custom intent from another intent in ASK sdk V2](https://github.com/alexa/alexa-skills-kit-sdk-for-nodejs/issues/391)
   * JSON Response
      * [IntentRequest](https://developer.amazon.com/docs/custom-skills/request-types-reference.html#intentrequest)
