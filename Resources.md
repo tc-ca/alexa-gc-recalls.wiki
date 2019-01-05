@@ -23,6 +23,7 @@
   * Bespoken Tools  
     * [Bespoken Docs](http://docs.bespoken.io/en/latest/)
     * [Getting Started With Unit Testing for Alexa](https://read.bespoken.io/unit-testing/getting-started/)
+    * [Getting Started With End-to-end Testing](https://read.bespoken.io/end-to-end/getting-started/)
     * [Script testing Tutorial](https://medium.com/bespokenio/how-to-test-alexa-skills-29b9146f5a47)
 
 * Alexa Skills Code Examples
