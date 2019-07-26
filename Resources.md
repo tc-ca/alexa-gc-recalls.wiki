@@ -16,7 +16,7 @@
   * [Lambda Versioning and Aliases with Alexa Skill - YouTube Video](https://www.youtube.com/watch?v=04Ph7qsze3Y)
   * [Is it possible to rename an AWS Lambda function?](https://stackoverflow.com/questions/36684520/is-it-possible-to-rename-an-aws-lambda-function )
   * [Setting lambda environmental variable using ask CLI](https://stackoverflow.com/questions/53508109/setting-lambda-environmental-variable-using-ask-cli/53640712?noredirect=1#comment94141868_53640712)
-
+  * [AWS CloudWatch Logs User Guide](https://docs.amazonaws.cn/en_us/AmazonCloudWatch/latest//logs/cwl-ug.pdf)
 * Skill Testing and Automation
   * [Amazon testing and automation blog](https://developer.amazon.com/blogs/alexa/post/e2f3d18c-13ca-4796-bc83-e8a196f20e57/building-engaging-alexa-skills-why-testing-and-automation-matter)
   * [Unit Testing: Creating Functional Alexa Skills](https://developer.amazon.com/blogs/alexa/post/35bdad3d-57c8-4623-88c6-815540697af5/unit-testing-create-functional-alexa-skills)
